@@ -1,0 +1,6 @@
+node_modules
+.DS_Store
+public/dist
+public/background.js*
+public/manifest.json
+package-lock.json

@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "copy-webpack-plugin": "^10.2.4",
+    "crypto-js": "^4.1.1",
+    "css-loader": "^6.7.1",
+    "glob": "^7.2.0",
+    "jquery": "^3.6.0",
+    "localforage": "^1.10.0",
+    "mini-css-extract-plugin": "^2.6.0",
+    "sass": "^1.49.9",
+    "sass-loader": "^12.6.0",
+    "vant": "^3.4.5",
+    "vue": "^3.2.31",
+    "vue-loader": "^17.0.0",
+    "vue-router": "^4.0.13",
+    "web-ext": "^8.8.0",
+    "webpack": "^5.70.0",
+    "webpack-cli": "^4.9.2"
+  },
+  "name": "deal_message_log",
+  "version": "1.0.0",
+  "description": "deal_message_log",
+  "main": "index.js",
+  "scripts": {
+    "dev3": "webpack --env v=3 --env watch",
+    "dev2": "webpack --env v=2 --env watch",
+    "firefox_xpi": "web-ext sign -s public --api-key=user:17281008:862 --api-secret=40162c04175a9fd96f9dc452d70d270a72fbdf5f99a0404c4ffd8b38e51cc4ba",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "[]"
+  ],
+  "author": "",
+  "license": "ISC"
+}

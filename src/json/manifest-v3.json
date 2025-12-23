@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "Influencer Marketing",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "./images/active.png",
+      "19": "./images/active.png",
+      "32": "./images/active.png",
+      "38": "./images/active.png"
+    }
+  },
+  "description": "Influencer Marketing Description",
+  "icons": {
+    "16": "./images/active.png",
+    "48": "./images/active.png",
+    "128": "./images/active.png"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*/*"
+      ],
+      "js": [
+        "./dist/js/jquery.js",
+        "./dist/js/content-script.js"
+      ],
+      "css": [
+        "./dist/css/content-script.css"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "./dist/js/inject.js"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
+    }
+  ]
+}
